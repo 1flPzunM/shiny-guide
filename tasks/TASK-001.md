@@ -1,3 +1,9 @@
-# TASK-001 — SQLite repository
+# TASK-001 — Requirements trace and domain rules
 
-Implement todo/__init__.py, todo/db.py and tests/test_db.py. Follow fixed interfaces. Acceptance: initialize twice without data loss; add exact shape/defaults; list order/filter; complete twice preserves timestamp; missing complete/delete raise KeyError; deletion persists; quoted/SQL-like titles stored literally; invalid status rejected by constraints. Use temporary files. Run full suite and checker. No service or CLI yet.
+Phase: Planning. Kind: plan. Dependencies: none.
+Required reading: AGENTS.md, specifications/PRODUCT.md, specifications/DEFINITION_OF_DONE.md, architecture/SYSTEM.md, architecture/DECISIONS.md, contracts/README.md; all relevant specifications, contracts, accepted ADRs and dependency outputs.
+
+## Scope and acceptance
+Map every requirement ID to measurable positive and denial criteria; define Todo lifecycle, invitation, membership, org suspension and scope boundaries. Resolve ambiguities conservatively.
+
+Required artifact: specifications/TRACEABILITY.md. This artifact must contain the actual deliverable or documented implementation/test evidence, not a placeholder. Run bootstrap gates and validate artifact against requirements. Record decisions, changed files, commands and actual observed outcomes. Update queue/state atomically as candidate; stop. Do not change unrelated functionality or weaken previous tests.

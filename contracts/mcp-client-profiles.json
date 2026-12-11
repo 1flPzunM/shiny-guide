@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "profiles": [
+    {
+      "id": "reader",
+      "scopes": [
+        "tasks.read"
+      ]
+    },
+    {
+      "id": "task_assistant",
+      "scopes": [
+        "tasks.read",
+        "tasks.create",
+        "tasks.update",
+        "tasks.complete"
+      ]
+    },
+    {
+      "id": "task_manager",
+      "scopes": [
+        "tasks.read",
+        "tasks.create",
+        "tasks.update",
+        "tasks.complete",
+        "tasks.delete"
+      ]
+    }
+  ],
+  "note": "Templates do not grant rights. Consent, live principal rights, explicit tenant/team grant and enabled tool required."
+}

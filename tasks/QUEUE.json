@@ -1,46 +1,731 @@
 {
+  "version": 1,
+  "branch": "enterprise",
   "tasks": [
     {
       "id": "TASK-001",
+      "phase": "Planning",
+      "kind": "plan",
+      "title": "Requirements trace and domain rules",
       "file": "tasks/TASK-001.md",
+      "artifact": "specifications/TRACEABILITY.md",
       "depends_on": [],
       "status": "pending",
+      "note": "",
       "evidence": null
     },
     {
       "id": "TASK-002",
+      "phase": "Planning",
+      "kind": "plan",
+      "title": "Provider and protocol compatibility",
       "file": "tasks/TASK-002.md",
+      "artifact": "architecture/adr/001-identity-protocols.md",
       "depends_on": [
         "TASK-001"
       ],
       "status": "pending",
+      "note": "",
       "evidence": null
     },
     {
       "id": "TASK-003",
+      "phase": "Planning",
+      "kind": "plan",
+      "title": "Architecture, data and operational decisions",
       "file": "tasks/TASK-003.md",
+      "artifact": "architecture/adr/002-system.md",
       "depends_on": [
         "TASK-002"
       ],
       "status": "pending",
+      "note": "",
       "evidence": null
     },
     {
       "id": "TASK-004",
+      "phase": "Planning",
+      "kind": "plan",
+      "title": "API, event and database contracts",
       "file": "tasks/TASK-004.md",
+      "artifact": "contracts/SERVICE_CONTRACTS.md",
       "depends_on": [
         "TASK-003"
       ],
       "status": "pending",
+      "note": "",
       "evidence": null
     },
     {
       "id": "TASK-005",
+      "phase": "Planning",
+      "kind": "plan",
+      "title": "Policy semantics and test vectors",
       "file": "tasks/TASK-005.md",
+      "artifact": "contracts/policy-vectors.json",
       "depends_on": [
         "TASK-004"
       ],
       "status": "pending",
+      "note": "",
+      "evidence": null
+    },
+    {
+      "id": "TASK-006",
+      "phase": "Planning",
+      "kind": "plan",
+      "title": "Threat model and security acceptance",
+      "file": "tasks/TASK-006.md",
+      "artifact": "architecture/THREAT_MODEL.md",
+      "depends_on": [
+        "TASK-005"
+      ],
+      "status": "pending",
+      "note": "",
+      "evidence": null
+    },
+    {
+      "id": "TASK-007",
+      "phase": "Planning",
+      "kind": "review",
+      "title": "Independent baseline review and freeze",
+      "file": "tasks/TASK-007.md",
+      "artifact": "architecture/BASELINE_REVIEW.md",
+      "depends_on": [
+        "TASK-006"
+      ],
+      "status": "pending",
+      "note": "",
+      "evidence": null
+    },
+    {
+      "id": "TASK-008",
+      "phase": "Foundation",
+      "kind": "build",
+      "title": "Go workspace and service skeleton",
+      "file": "tasks/TASK-008.md",
+      "artifact": "services/go.mod",
+      "depends_on": [
+        "TASK-007"
+      ],
+      "status": "pending",
+      "note": "",
+      "evidence": null
+    },
+    {
+      "id": "TASK-009",
+      "phase": "Foundation",
+      "kind": "build",
+      "title": "Next.js customer/admin workspaces",
+      "file": "tasks/TASK-009.md",
+      "artifact": "apps/package.json",
+      "depends_on": [
+        "TASK-008"
+      ],
+      "status": "pending",
+      "note": "",
+      "evidence": null
+    },
+    {
+      "id": "TASK-010",
+      "phase": "Foundation",
+      "kind": "build",
+      "title": "Local infrastructure and CI",
+      "file": "tasks/TASK-010.md",
+      "artifact": "compose.yaml",
+      "depends_on": [
+        "TASK-009"
+      ],
+      "status": "pending",
+      "note": "",
+      "evidence": null
+    },
+    {
+      "id": "TASK-011",
+      "phase": "Foundation",
+      "kind": "build",
+      "title": "Migrations and tenant database guards",
+      "file": "tasks/TASK-011.md",
+      "artifact": "infrastructure/postgres/README.md",
+      "depends_on": [
+        "TASK-010"
+      ],
+      "status": "pending",
+      "note": "",
+      "evidence": null
+    },
+    {
+      "id": "TASK-012",
+      "phase": "Foundation",
+      "kind": "build",
+      "title": "Service transport and workload identity",
+      "file": "tasks/TASK-012.md",
+      "artifact": "services/internal/transport/README.md",
+      "depends_on": [
+        "TASK-011"
+      ],
+      "status": "pending",
+      "note": "",
+      "evidence": null
+    },
+    {
+      "id": "TASK-013",
+      "phase": "Foundation",
+      "kind": "build",
+      "title": "Redis and rate limiting",
+      "file": "tasks/TASK-013.md",
+      "artifact": "services/internal/cache/README.md",
+      "depends_on": [
+        "TASK-012"
+      ],
+      "status": "pending",
+      "note": "",
+      "evidence": null
+    },
+    {
+      "id": "TASK-014",
+      "phase": "Foundation",
+      "kind": "review",
+      "title": "Foundation integration review",
+      "file": "tasks/TASK-014.md",
+      "artifact": "reviews/FOUNDATION.md",
+      "depends_on": [
+        "TASK-013"
+      ],
+      "status": "pending",
+      "note": "",
+      "evidence": null
+    },
+    {
+      "id": "TASK-015",
+      "phase": "Identity and tenancy",
+      "kind": "build",
+      "title": "Identity provider bootstrap",
+      "file": "tasks/TASK-015.md",
+      "artifact": "infrastructure/identity/README.md",
+      "depends_on": [
+        "TASK-014"
+      ],
+      "status": "pending",
+      "note": "",
+      "evidence": null
+    },
+    {
+      "id": "TASK-016",
+      "phase": "Identity and tenancy",
+      "kind": "build",
+      "title": "OIDC login and session lifecycle",
+      "file": "tasks/TASK-016.md",
+      "artifact": "services/identity/README.md",
+      "depends_on": [
+        "TASK-015"
+      ],
+      "status": "pending",
+      "note": "",
+      "evidence": null
+    },
+    {
+      "id": "TASK-017",
+      "phase": "Identity and tenancy",
+      "kind": "build",
+      "title": "Organizations and lifecycle",
+      "file": "tasks/TASK-017.md",
+      "artifact": "services/organizations/README.md",
+      "depends_on": [
+        "TASK-016"
+      ],
+      "status": "pending",
+      "note": "",
+      "evidence": null
+    },
+    {
+      "id": "TASK-018",
+      "phase": "Identity and tenancy",
+      "kind": "build",
+      "title": "Teams and membership invitations",
+      "file": "tasks/TASK-018.md",
+      "artifact": "services/organizations/teams/README.md",
+      "depends_on": [
+        "TASK-017"
+      ],
+      "status": "pending",
+      "note": "",
+      "evidence": null
+    },
+    {
+      "id": "TASK-019",
+      "phase": "Identity and tenancy",
+      "kind": "build",
+      "title": "Authorization catalog and roles",
+      "file": "tasks/TASK-019.md",
+      "artifact": "services/authorization/README.md",
+      "depends_on": [
+        "TASK-018"
+      ],
+      "status": "pending",
+      "note": "",
+      "evidence": null
+    },
+    {
+      "id": "TASK-020",
+      "phase": "Identity and tenancy",
+      "kind": "build",
+      "title": "Policy decision engine",
+      "file": "tasks/TASK-020.md",
+      "artifact": "services/authorization/policy/README.md",
+      "depends_on": [
+        "TASK-019"
+      ],
+      "status": "pending",
+      "note": "",
+      "evidence": null
+    },
+    {
+      "id": "TASK-021",
+      "phase": "Identity and tenancy",
+      "kind": "build",
+      "title": "Delegation and matrix mutation APIs",
+      "file": "tasks/TASK-021.md",
+      "artifact": "services/authorization/grants/README.md",
+      "depends_on": [
+        "TASK-020"
+      ],
+      "status": "pending",
+      "note": "",
+      "evidence": null
+    },
+    {
+      "id": "TASK-022",
+      "phase": "Identity and tenancy",
+      "kind": "build",
+      "title": "Audit event pipeline",
+      "file": "tasks/TASK-022.md",
+      "artifact": "services/audit/README.md",
+      "depends_on": [
+        "TASK-021"
+      ],
+      "status": "pending",
+      "note": "",
+      "evidence": null
+    },
+    {
+      "id": "TASK-023",
+      "phase": "Identity and tenancy",
+      "kind": "review",
+      "title": "Tenant and authorization adversarial review",
+      "file": "tasks/TASK-023.md",
+      "artifact": "reviews/TENANCY_AUTHZ.md",
+      "depends_on": [
+        "TASK-022"
+      ],
+      "status": "pending",
+      "note": "",
+      "evidence": null
+    },
+    {
+      "id": "TASK-024",
+      "phase": "SSO and OAuth",
+      "kind": "build",
+      "title": "Tenant SAML connection configuration",
+      "file": "tasks/TASK-024.md",
+      "artifact": "services/identity/saml/README.md",
+      "depends_on": [
+        "TASK-023"
+      ],
+      "status": "pending",
+      "note": "",
+      "evidence": null
+    },
+    {
+      "id": "TASK-025",
+      "phase": "SSO and OAuth",
+      "kind": "build",
+      "title": "SAML federation and group mapping",
+      "file": "tasks/TASK-025.md",
+      "artifact": "tests/saml/README.md",
+      "depends_on": [
+        "TASK-024"
+      ],
+      "status": "pending",
+      "note": "",
+      "evidence": null
+    },
+    {
+      "id": "TASK-026",
+      "phase": "SSO and OAuth",
+      "kind": "build",
+      "title": "OAuth discovery and resource validation",
+      "file": "tasks/TASK-026.md",
+      "artifact": "services/oauth/README.md",
+      "depends_on": [
+        "TASK-025"
+      ],
+      "status": "pending",
+      "note": "",
+      "evidence": null
+    },
+    {
+      "id": "TASK-027",
+      "phase": "SSO and OAuth",
+      "kind": "build",
+      "title": "Dynamic client onboarding",
+      "file": "tasks/TASK-027.md",
+      "artifact": "services/oauth/registration/README.md",
+      "depends_on": [
+        "TASK-026"
+      ],
+      "status": "pending",
+      "note": "",
+      "evidence": null
+    },
+    {
+      "id": "TASK-028",
+      "phase": "SSO and OAuth",
+      "kind": "build",
+      "title": "OAuth consent and delegated grants",
+      "file": "tasks/TASK-028.md",
+      "artifact": "services/oauth/grants/README.md",
+      "depends_on": [
+        "TASK-027"
+      ],
+      "status": "pending",
+      "note": "",
+      "evidence": null
+    },
+    {
+      "id": "TASK-029",
+      "phase": "SSO and OAuth",
+      "kind": "build",
+      "title": "Revocation and service identities",
+      "file": "tasks/TASK-029.md",
+      "artifact": "services/oauth/revocation/README.md",
+      "depends_on": [
+        "TASK-028"
+      ],
+      "status": "pending",
+      "note": "",
+      "evidence": null
+    },
+    {
+      "id": "TASK-030",
+      "phase": "SSO and OAuth",
+      "kind": "review",
+      "title": "Federation and OAuth adversarial review",
+      "file": "tasks/TASK-030.md",
+      "artifact": "reviews/IDENTITY_OAUTH.md",
+      "depends_on": [
+        "TASK-029"
+      ],
+      "status": "pending",
+      "note": "",
+      "evidence": null
+    },
+    {
+      "id": "TASK-031",
+      "phase": "Business and MCP",
+      "kind": "build",
+      "title": "Todo domain persistence",
+      "file": "tasks/TASK-031.md",
+      "artifact": "services/tasks/README.md",
+      "depends_on": [
+        "TASK-030"
+      ],
+      "status": "pending",
+      "note": "",
+      "evidence": null
+    },
+    {
+      "id": "TASK-032",
+      "phase": "Business and MCP",
+      "kind": "build",
+      "title": "Todo API and permission checks",
+      "file": "tasks/TASK-032.md",
+      "artifact": "services/tasks/api/README.md",
+      "depends_on": [
+        "TASK-031"
+      ],
+      "status": "pending",
+      "note": "",
+      "evidence": null
+    },
+    {
+      "id": "TASK-033",
+      "phase": "Business and MCP",
+      "kind": "build",
+      "title": "Customer gateway",
+      "file": "tasks/TASK-033.md",
+      "artifact": "services/gateway/README.md",
+      "depends_on": [
+        "TASK-032"
+      ],
+      "status": "pending",
+      "note": "",
+      "evidence": null
+    },
+    {
+      "id": "TASK-034",
+      "phase": "Business and MCP",
+      "kind": "build",
+      "title": "MCP protocol and registry",
+      "file": "tasks/TASK-034.md",
+      "artifact": "services/mcp/README.md",
+      "depends_on": [
+        "TASK-033"
+      ],
+      "status": "pending",
+      "note": "",
+      "evidence": null
+    },
+    {
+      "id": "TASK-035",
+      "phase": "Business and MCP",
+      "kind": "build",
+      "title": "MCP tool execution and permission matrix",
+      "file": "tasks/TASK-035.md",
+      "artifact": "services/mcp/tools/README.md",
+      "depends_on": [
+        "TASK-034"
+      ],
+      "status": "pending",
+      "note": "",
+      "evidence": null
+    },
+    {
+      "id": "TASK-036",
+      "phase": "Business and MCP",
+      "kind": "build",
+      "title": "MCP interoperability and revocation",
+      "file": "tasks/TASK-036.md",
+      "artifact": "tests/mcp/README.md",
+      "depends_on": [
+        "TASK-035"
+      ],
+      "status": "pending",
+      "note": "",
+      "evidence": null
+    },
+    {
+      "id": "TASK-037",
+      "phase": "Business and MCP",
+      "kind": "review",
+      "title": "Independent API/MCP security review",
+      "file": "tasks/TASK-037.md",
+      "artifact": "reviews/MCP.md",
+      "depends_on": [
+        "TASK-036"
+      ],
+      "status": "pending",
+      "note": "",
+      "evidence": null
+    },
+    {
+      "id": "TASK-038",
+      "phase": "Administration",
+      "kind": "build",
+      "title": "Platform control service",
+      "file": "tasks/TASK-038.md",
+      "artifact": "services/platform-control/README.md",
+      "depends_on": [
+        "TASK-037"
+      ],
+      "status": "pending",
+      "note": "",
+      "evidence": null
+    },
+    {
+      "id": "TASK-039",
+      "phase": "Administration",
+      "kind": "build",
+      "title": "Platform admin API",
+      "file": "tasks/TASK-039.md",
+      "artifact": "services/admin-api/README.md",
+      "depends_on": [
+        "TASK-038"
+      ],
+      "status": "pending",
+      "note": "",
+      "evidence": null
+    },
+    {
+      "id": "TASK-040",
+      "phase": "Administration",
+      "kind": "build",
+      "title": "Global OAuth/MCP administration",
+      "file": "tasks/TASK-040.md",
+      "artifact": "services/platform-control/integrations/README.md",
+      "depends_on": [
+        "TASK-039"
+      ],
+      "status": "pending",
+      "note": "",
+      "evidence": null
+    },
+    {
+      "id": "TASK-041",
+      "phase": "Administration",
+      "kind": "build",
+      "title": "Customer app login and organization navigation",
+      "file": "tasks/TASK-041.md",
+      "artifact": "apps/web/README.md",
+      "depends_on": [
+        "TASK-040"
+      ],
+      "status": "pending",
+      "note": "",
+      "evidence": null
+    },
+    {
+      "id": "TASK-042",
+      "phase": "Administration",
+      "kind": "build",
+      "title": "Customer Todo and team management",
+      "file": "tasks/TASK-042.md",
+      "artifact": "apps/web/features/tasks/README.md",
+      "depends_on": [
+        "TASK-041"
+      ],
+      "status": "pending",
+      "note": "",
+      "evidence": null
+    },
+    {
+      "id": "TASK-043",
+      "phase": "Administration",
+      "kind": "build",
+      "title": "Customer role and permission matrix",
+      "file": "tasks/TASK-043.md",
+      "artifact": "apps/web/features/permissions/README.md",
+      "depends_on": [
+        "TASK-042"
+      ],
+      "status": "pending",
+      "note": "",
+      "evidence": null
+    },
+    {
+      "id": "TASK-044",
+      "phase": "Administration",
+      "kind": "build",
+      "title": "Customer SSO OAuth MCP settings",
+      "file": "tasks/TASK-044.md",
+      "artifact": "apps/web/features/integrations/README.md",
+      "depends_on": [
+        "TASK-043"
+      ],
+      "status": "pending",
+      "note": "",
+      "evidence": null
+    },
+    {
+      "id": "TASK-045",
+      "phase": "Administration",
+      "kind": "build",
+      "title": "Platform admin login and dashboard",
+      "file": "tasks/TASK-045.md",
+      "artifact": "apps/admin/README.md",
+      "depends_on": [
+        "TASK-044"
+      ],
+      "status": "pending",
+      "note": "",
+      "evidence": null
+    },
+    {
+      "id": "TASK-046",
+      "phase": "Administration",
+      "kind": "build",
+      "title": "Platform staff and permission matrix",
+      "file": "tasks/TASK-046.md",
+      "artifact": "apps/admin/features/permissions/README.md",
+      "depends_on": [
+        "TASK-045"
+      ],
+      "status": "pending",
+      "note": "",
+      "evidence": null
+    },
+    {
+      "id": "TASK-047",
+      "phase": "Administration",
+      "kind": "build",
+      "title": "Platform security, registry, flags and quotas UI",
+      "file": "tasks/TASK-047.md",
+      "artifact": "apps/admin/features/platform/README.md",
+      "depends_on": [
+        "TASK-046"
+      ],
+      "status": "pending",
+      "note": "",
+      "evidence": null
+    },
+    {
+      "id": "TASK-048",
+      "phase": "Administration",
+      "kind": "review",
+      "title": "Independent administration and browser review",
+      "file": "tasks/TASK-048.md",
+      "artifact": "reviews/ADMIN_UI.md",
+      "depends_on": [
+        "TASK-047"
+      ],
+      "status": "pending",
+      "note": "",
+      "evidence": null
+    },
+    {
+      "id": "TASK-049",
+      "phase": "Release verification",
+      "kind": "build",
+      "title": "Observability and operational recovery",
+      "file": "tasks/TASK-049.md",
+      "artifact": "infrastructure/operations/README.md",
+      "depends_on": [
+        "TASK-048"
+      ],
+      "status": "pending",
+      "note": "",
+      "evidence": null
+    },
+    {
+      "id": "TASK-050",
+      "phase": "Release verification",
+      "kind": "review",
+      "title": "Independent whole-system security verification",
+      "file": "tasks/TASK-050.md",
+      "artifact": "reviews/SECURITY.md",
+      "depends_on": [
+        "TASK-049"
+      ],
+      "status": "pending",
+      "note": "",
+      "evidence": null
+    },
+    {
+      "id": "TASK-051",
+      "phase": "Release verification",
+      "kind": "review",
+      "title": "Load and resilience verification",
+      "file": "tasks/TASK-051.md",
+      "artifact": "reviews/PERFORMANCE.md",
+      "depends_on": [
+        "TASK-050"
+      ],
+      "status": "pending",
+      "note": "",
+      "evidence": null
+    },
+    {
+      "id": "TASK-052",
+      "phase": "Release verification",
+      "kind": "review",
+      "title": "Final acceptance and reproducibility",
+      "file": "tasks/TASK-052.md",
+      "artifact": "reviews/RELEASE.md",
+      "depends_on": [
+        "TASK-051"
+      ],
+      "status": "pending",
+      "note": "",
       "evidence": null
     }
   ]

@@ -1,0 +1,134 @@
+{
+  "version": 1,
+  "default": "deny",
+  "permissions": [
+    {
+      "id": "platform.organizations.read",
+      "domain": "platform"
+    },
+    {
+      "id": "platform.organizations.manage",
+      "domain": "platform"
+    },
+    {
+      "id": "platform.staff.read",
+      "domain": "platform"
+    },
+    {
+      "id": "platform.staff.manage",
+      "domain": "platform"
+    },
+    {
+      "id": "platform.identity.manage",
+      "domain": "platform"
+    },
+    {
+      "id": "platform.oauth.manage",
+      "domain": "platform"
+    },
+    {
+      "id": "platform.mcp.manage",
+      "domain": "platform"
+    },
+    {
+      "id": "platform.flags.manage",
+      "domain": "platform"
+    },
+    {
+      "id": "platform.quotas.manage",
+      "domain": "platform"
+    },
+    {
+      "id": "platform.audit.read",
+      "domain": "platform"
+    },
+    {
+      "id": "platform.health.read",
+      "domain": "platform"
+    },
+    {
+      "id": "platform.support.approve",
+      "domain": "platform"
+    },
+    {
+      "id": "organization.read",
+      "domain": "organization"
+    },
+    {
+      "id": "organization.manage",
+      "domain": "organization"
+    },
+    {
+      "id": "organization.members.read",
+      "domain": "organization"
+    },
+    {
+      "id": "organization.members.invite",
+      "domain": "organization"
+    },
+    {
+      "id": "organization.members.manage",
+      "domain": "organization"
+    },
+    {
+      "id": "organization.roles.read",
+      "domain": "organization"
+    },
+    {
+      "id": "organization.roles.manage",
+      "domain": "organization"
+    },
+    {
+      "id": "organization.sso.manage",
+      "domain": "organization"
+    },
+    {
+      "id": "organization.oauth.manage",
+      "domain": "organization"
+    },
+    {
+      "id": "organization.mcp.manage",
+      "domain": "organization"
+    },
+    {
+      "id": "organization.audit.read",
+      "domain": "organization"
+    },
+    {
+      "id": "organization.teams.read",
+      "domain": "organization"
+    },
+    {
+      "id": "organization.teams.manage",
+      "domain": "organization"
+    },
+    {
+      "id": "team.read",
+      "domain": "team"
+    },
+    {
+      "id": "team.members.manage",
+      "domain": "team"
+    },
+    {
+      "id": "tasks.read",
+      "domain": "team"
+    },
+    {
+      "id": "tasks.create",
+      "domain": "team"
+    },
+    {
+      "id": "tasks.update",
+      "domain": "team"
+    },
+    {
+      "id": "tasks.complete",
+      "domain": "team"
+    },
+    {
+      "id": "tasks.delete",
+      "domain": "team"
+    }
+  ]
+}

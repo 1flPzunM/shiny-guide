@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "gates": [
+    {
+      "id": "bootstrap",
+      "commands": [
+        [
+          "python3",
+          "scripts/check_state.py"
+        ],
+        [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests/protocol",
+          "-v"
+        ]
+      ]
+    }
+  ]
+}

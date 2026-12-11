@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "default": "deny",
+  "tools": [
+    {
+      "name": "tasks.list",
+      "permission": "tasks.read",
+      "scope": "tasks.read",
+      "resource": "team",
+      "enabled_by_default": true
+    },
+    {
+      "name": "tasks.get",
+      "permission": "tasks.read",
+      "scope": "tasks.read",
+      "resource": "team",
+      "enabled_by_default": true
+    },
+    {
+      "name": "tasks.create",
+      "permission": "tasks.create",
+      "scope": "tasks.create",
+      "resource": "team",
+      "enabled_by_default": true
+    },
+    {
+      "name": "tasks.update",
+      "permission": "tasks.update",
+      "scope": "tasks.update",
+      "resource": "team",
+      "enabled_by_default": true
+    },
+    {
+      "name": "tasks.complete",
+      "permission": "tasks.complete",
+      "scope": "tasks.complete",
+      "resource": "team",
+      "enabled_by_default": true
+    },
+    {
+      "name": "tasks.delete",
+      "permission": "tasks.delete",
+      "scope": "tasks.delete",
+      "resource": "team",
+      "enabled_by_default": false
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "version": 1,
+  "roles": [
+    {
+      "id": "platform_owner",
+      "domain": "platform",
+      "allow": [
+        "platform.organizations.read",
+        "platform.organizations.manage",
+        "platform.staff.read",
+        "platform.staff.manage",
+        "platform.identity.manage",
+        "platform.oauth.manage",
+        "platform.mcp.manage",
+        "platform.flags.manage",
+        "platform.quotas.manage",
+        "platform.audit.read",
+        "platform.health.read",
+        "platform.support.approve"
+      ]
+    },
+    {
+      "id": "platform_admin",
+      "domain": "platform",
+      "allow": [
+        "platform.organizations.read",
+        "platform.organizations.manage",
+        "platform.staff.read",
+        "platform.oauth.manage",
+        "platform.mcp.manage",
+        "platform.flags.manage",
+        "platform.quotas.manage",
+        "platform.audit.read",
+        "platform.health.read"
+      ]
+    },
+    {
+      "id": "security_admin",
+      "domain": "platform",
+      "allow": [
+        "platform.staff.read",
+        "platform.identity.manage",
+        "platform.oauth.manage",
+        "platform.mcp.manage",
+        "platform.audit.read",
+        "platform.support.approve"
+      ]
+    },
+    {
+      "id": "support_operator",
+      "domain": "platform",
+      "allow": [
+        "platform.organizations.read",
+        "platform.health.read"
+      ]
+    },
+    {
+      "id": "platform_auditor",
+      "domain": "platform",
+      "allow": [
+        "platform.audit.read",
+        "platform.health.read"
+      ]
+    },
+    {
+      "id": "organization_owner",
+      "domain": "organization",
+      "allow": [
+        "organization.read",
+        "organization.manage",
+        "organization.members.read",
+        "organization.members.invite",
+        "organization.members.manage",
+        "organization.roles.read",
+        "organization.roles.manage",
+        "organization.sso.manage",
+        "organization.oauth.manage",
+        "organization.mcp.manage",
+        "organization.audit.read",
+        "organization.teams.read",
+        "organization.teams.manage",
+        "team.read",
+        "team.members.manage",
+        "tasks.read",
+        "tasks.create",
+        "tasks.update",
+        "tasks.complete",
+        "tasks.delete"
+      ]
+    },
+    {
+      "id": "organization_admin",
+      "domain": "organization",
+      "allow": [
+        "organization.read",
+        "organization.members.read",
+        "organization.members.invite",
+        "organization.members.manage",
+        "organization.roles.read",
+        "organization.roles.manage",
+        "organization.sso.manage",
+        "organization.oauth.manage",
+        "organization.mcp.manage",
+        "organization.audit.read",
+        "organization.teams.read",
+        "organization.teams.manage",
+        "team.read",
+        "team.members.manage",
+        "tasks.read",
+        "tasks.create",
+        "tasks.update",
+        "tasks.complete",
+        "tasks.delete"
+      ]
+    },
+    {
+      "id": "team_lead",
+      "domain": "team",
+      "allow": [
+        "team.read",
+        "team.members.manage",
+        "tasks.read",
+        "tasks.create",
+        "tasks.update",
+        "tasks.complete",
+        "tasks.delete"
+      ]
+    },
+    {
+      "id": "member",
+      "domain": "team",
+      "allow": [
+        "team.read",
+        "tasks.read",
+        "tasks.create",
+        "tasks.update",
+        "tasks.complete"
+      ]
+    },
+    {
+      "id": "viewer",
+      "domain": "team",
+      "allow": [
+        "team.read",
+        "tasks.read"
+      ]
+    }
+  ]
+}
