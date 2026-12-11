@@ -1,0 +1,47 @@
+{
+  "tasks": [
+    {
+      "id": "TASK-001",
+      "file": "tasks/TASK-001.md",
+      "depends_on": [],
+      "status": "pending",
+      "evidence": null
+    },
+    {
+      "id": "TASK-002",
+      "file": "tasks/TASK-002.md",
+      "depends_on": [
+        "TASK-001"
+      ],
+      "status": "pending",
+      "evidence": null
+    },
+    {
+      "id": "TASK-003",
+      "file": "tasks/TASK-003.md",
+      "depends_on": [
+        "TASK-002"
+      ],
+      "status": "pending",
+      "evidence": null
+    },
+    {
+      "id": "TASK-004",
+      "file": "tasks/TASK-004.md",
+      "depends_on": [
+        "TASK-003"
+      ],
+      "status": "pending",
+      "evidence": null
+    },
+    {
+      "id": "TASK-005",
+      "file": "tasks/TASK-005.md",
+      "depends_on": [
+        "TASK-004"
+      ],
+      "status": "pending",
+      "evidence": null
+    }
+  ]
+}
